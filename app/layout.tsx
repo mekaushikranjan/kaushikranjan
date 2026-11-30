@@ -84,15 +84,44 @@ export const viewport: Viewport = {
 
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "Person",
-  name: "Kaushik Ranjan",
-  url: "https://kaushikranjan.com",
-  sameAs: [
-    "https://github.com/mekaushikranjan",
-    "https://www.linkedin.com/in/mekaushikranjan/",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://kaushikranjan.com/#person",
+      name: "Kaushik Ranjan",
+      url: "https://kaushikranjan.com",
+      image: "https://kaushikranjan.com/og.png",
+      jobTitle: "Developer & Creative Technologist",
+      description:
+        "Developer and creative technologist based in India, building digital worlds, interactive websites, apps, and 3D experiences.",
+      sameAs: [
+        "https://github.com/mekaushikranjan",
+        "https://www.linkedin.com/in/mekaushikranjan/",
+      ],
+      knowsAbout: [
+        "Web Development",
+        "Creative Technology",
+        "3D Web Experiences",
+        "Interactive Design",
+        "Frontend Development",
+        "Motion Design",
+        "Next.js",
+        "React",
+        "TypeScript",
+      ],
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://kaushikranjan.com/#website",
+      url: "https://kaushikranjan.com",
+      name: "Kaushik Ranjan",
+      description:
+        "Official portfolio of Kaushik Ranjan — Developer & Creative Technologist. Launching January 2027.",
+      publisher: {
+        "@id": "https://kaushikranjan.com/#person",
+      },
+    },
   ],
-  jobTitle: "Creative Technologist & Developer",
-  description: "Portfolio of Kaushik Ranjan. Launching January 2027.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
