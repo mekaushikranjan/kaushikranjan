@@ -1,0 +1,108 @@
+import type { Metadata, Viewport } from "next";
+import { Instrument_Serif, Outfit, Space_Grotesk } from "next/font/google";
+import "./globals.css";
+
+const outfit = Outfit({ subsets: ["latin"], variable: "--font-outfit", weight: ["300", "400", "600"] });
+const instrument = Instrument_Serif({ subsets: ["latin"], variable: "--font-instrument", weight: "400", style: "italic" });
+const spaceGrotesk = Space_Grotesk({ subsets: ["latin"], variable: "--font-space", weight: ["400", "500", "600", "700"] });
+
+export const metadata: Metadata = {
+  metadataBase: new URL("https://kaushikranjan.com"),
+  title: "Kaushik Ranjan — Launching January 2027",
+  description:
+    "Official website of Kaushik Ranjan. Creative technologist and developer crafting digital worlds and interactive web experiences. Launching January 2027.",
+  keywords: [
+    "Kaushik Ranjan",
+    "Creative Technologist",
+    "Frontend Developer",
+    "Interactive 3D",
+    "Motion Design",
+    "Portfolio",
+    "Web Developer India",
+    "Next.js Developer",
+  ],
+  authors: [{ name: "Kaushik Ranjan", url: "https://kaushikranjan.com" }],
+  creator: "Kaushik Ranjan",
+  publisher: "Kaushik Ranjan",
+  alternates: {
+    canonical: "https://kaushikranjan.com",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  openGraph: {
+    title: "Kaushik Ranjan — Launching January 2027",
+    description:
+      "Creative technologist and developer crafting digital worlds and interactive web experiences. Launching January 2027.",
+    url: "https://kaushikranjan.com",
+    siteName: "Kaushik Ranjan",
+    locale: "en_US",
+    type: "website",
+    images: [
+      {
+        url: "/og.png",
+        width: 1200,
+        height: 630,
+        alt: "Kaushik Ranjan — Launching January 2027",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Kaushik Ranjan — Launching January 2027",
+    description:
+      "Creative technologist and developer crafting digital worlds and interactive web experiences. Launching January 2027.",
+    images: ["/og.png"],
+    creator: "@mekaushikranjan",
+  },
+  icons: {
+    icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/favicon.png", sizes: "32x32", type: "image/png" },
+      { url: "/favicon.ico" },
+    ],
+    apple: [
+      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+    ],
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#02060f",
+  viewportFit: "cover",
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Kaushik Ranjan",
+  url: "https://kaushikranjan.com",
+  sameAs: [
+    "https://github.com/mekaushikranjan",
+    "https://www.linkedin.com/in/mekaushikranjan/",
+  ],
+  jobTitle: "Creative Technologist & Developer",
+  description: "Portfolio of Kaushik Ranjan. Launching January 2027.",
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en" className={`${outfit.variable} ${instrument.variable} ${spaceGrotesk.variable}`}>
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+      </head>
+      <body className="font-sans antialiased">{children}</body>
+    </html>
+  );
+}
