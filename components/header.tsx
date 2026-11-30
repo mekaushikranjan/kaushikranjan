@@ -14,7 +14,7 @@ export function Header() {
           <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand opacity-75" />
           <span className="relative inline-flex size-2 rounded-full bg-brand" />
         </span>
-        <span className="font-[family-name:var(--font-space)]">
+        <span className="font-[family-name:var(--font-syne)] font-bold">
           January 2027
         </span>
       </div>

@@ -4,7 +4,7 @@ import { motion, useMotionTemplate, useSpring, useTransform } from "motion/react
 
 type Word = { t: string; serif?: boolean };
 const lines: Word[][] = [
-  [{ t: "Kaushik" }, { t: "Ranjan" }],
+  [{ t: "Kaushik" }, { t: " Ranjan" }],
 ];
 
 export function Hero({ ready = true }: { ready?: boolean }) {
@@ -37,7 +37,7 @@ export function Hero({ ready = true }: { ready?: boolean }) {
       <motion.div style={{ rotateX, rotateY, transformStyle: "preserve-3d" }} className="w-full max-w-7xl">
         <h1
           aria-label="Kaushik Ranjan"
-          className="font-[family-name:var(--font-space)] text-[clamp(32px,8vw,112px)] font-semibold leading-tight tracking-tight sm:tracking-tighter [transform-style:preserve-3d]"
+          className="font-[family-name:var(--font-syne)] text-[clamp(32px,8vw,112px)] font-bold leading-tight tracking-tight sm:tracking-tighter [transform-style:preserve-3d]"
         >
           {lines.map((line, li) => (
             <motion.div
@@ -70,7 +70,7 @@ export function Hero({ ready = true }: { ready?: boolean }) {
           initial={{ opacity: 0, y: 12 }}
           animate={ready ? { opacity: 1, y: 0 } : undefined}
           transition={{ duration: 0.9, delay: 0.3 }}
-          className="mt-4 font-[family-name:var(--font-space)] text-xs font-medium uppercase tracking-[0.25em] text-[#bed2eb]/80 sm:mt-6 sm:text-sm sm:tracking-[0.3em] md:text-base"
+          className="mt-4 font-[family-name:var(--font-syne)] text-xs font-semibold uppercase tracking-[0.25em] text-[#bed2eb]/80 sm:mt-6 sm:text-sm sm:tracking-[0.3em] md:text-base"
         >
           Developer &amp; Creative Technologist
         </motion.p>

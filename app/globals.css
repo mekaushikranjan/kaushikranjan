@@ -3,7 +3,7 @@
 @theme inline {
   --font-sans: var(--font-outfit);
   --font-serif: var(--font-instrument);
-  --font-space: var(--font-space);
+  --font-display: var(--font-syne);
 }
 
 @theme {

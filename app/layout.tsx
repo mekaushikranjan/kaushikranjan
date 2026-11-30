@@ -1,10 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { Instrument_Serif, Outfit, Space_Grotesk } from "next/font/google";
+import { Instrument_Serif, Outfit, Syne } from "next/font/google";
 import "./globals.css";
 
 const outfit = Outfit({ subsets: ["latin"], variable: "--font-outfit", weight: ["300", "400", "600"] });
 const instrument = Instrument_Serif({ subsets: ["latin"], variable: "--font-instrument", weight: "400", style: "italic" });
-const spaceGrotesk = Space_Grotesk({ subsets: ["latin"], variable: "--font-space", weight: ["400", "500", "600", "700"] });
+const syne = Syne({ subsets: ["latin"], variable: "--font-syne", weight: ["400", "600", "700", "800"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://kaushikranjan.com"),
@@ -126,7 +126,7 @@ const jsonLd = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning className={`${outfit.variable} ${instrument.variable} ${spaceGrotesk.variable}`}>
+    <html lang="en" suppressHydrationWarning className={`${outfit.variable} ${instrument.variable} ${syne.variable}`}>
       <head>
         <script
           type="application/ld+json"
