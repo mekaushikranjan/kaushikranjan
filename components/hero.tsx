@@ -24,8 +24,10 @@ export function Hero({ ready = true }: { ready?: boolean }) {
 
   return (
     <section
-      className="relative z-10 flex min-h-dvh flex-col items-center justify-center px-4 py-20 text-center [perspective:1000px] sm:px-6 md:px-8"
+      className="relative z-10 flex h-dvh max-h-dvh w-full flex-col items-center justify-center overflow-hidden px-4 text-center [perspective:1000px] sm:px-6 md:px-8"
       onPointerMove={(e) => {
+        // Only apply 3D cursor tilt on desktop mouse/trackpad, not touch screens
+        if (e.pointerType === "touch") return;
         mx.set(e.clientX / window.innerWidth - 0.5);
         my.set(e.clientY / window.innerHeight - 0.5);
       }}
