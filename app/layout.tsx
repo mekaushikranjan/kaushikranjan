@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     title: "Kaushik Ranjan — Launching January 2027",
     description:
       "Creative technologist and developer crafting digital worlds and interactive web experiences. Launching January 2027.",
-    url: "https://kaushikranjan.com",
+    url: "https://www.kaushikranjan.com",
     siteName: "Kaushik Ranjan",
     locale: "en_US",
     type: "website",
@@ -66,9 +66,10 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/favicon.ico", sizes: "any" },
       { url: "/favicon.png", sizes: "32x32", type: "image/png" },
-      { url: "/favicon.ico" },
     ],
+    shortcut: ["/icon.svg"],
     apple: [
       { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
     ],
