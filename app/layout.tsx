@@ -8,9 +8,9 @@ const spaceGrotesk = Space_Grotesk({ subsets: ["latin"], variable: "--font-space
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://kaushikranjan.com"),
-  title: "Kaushik Ranjan — Launching January 2027",
+  title: "Kaushik Ranjan — Developer & Creative Technologist",
   description:
-    "Official website of Kaushik Ranjan. Creative technologist and developer crafting digital worlds and interactive web experiences. Launching January 2027.",
+    "Developer & creative technologist crafting digital worlds, websites, apps, and interactive 3D experiences. Official portfolio launching January 2027.",
   keywords: [
     "Kaushik Ranjan",
     "Creative Technologist",
@@ -39,28 +39,29 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Kaushik Ranjan — Launching January 2027",
+    title: "Kaushik Ranjan — Developer & Creative Technologist",
     description:
-      "Creative technologist and developer crafting digital worlds and interactive web experiences. Launching January 2027.",
-    url: "https://www.kaushikranjan.com",
+      "Developer & creative technologist crafting digital worlds, websites, apps, and interactive 3D experiences. Official portfolio launching January 2027.",
+    url: "https://kaushikranjan.com",
     siteName: "Kaushik Ranjan",
     locale: "en_US",
     type: "website",
     images: [
       {
-        url: "/og.png",
+        url: "https://kaushikranjan.com/og.png",
         width: 1200,
         height: 630,
-        alt: "Kaushik Ranjan — Launching January 2027",
+        alt: "Kaushik Ranjan — Developer & Creative Technologist",
+        type: "image/png",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kaushik Ranjan — Launching January 2027",
+    title: "Kaushik Ranjan — Developer & Creative Technologist",
     description:
-      "Creative technologist and developer crafting digital worlds and interactive web experiences. Launching January 2027.",
-    images: ["/og.png"],
+      "Developer & creative technologist crafting digital worlds, websites, apps, and interactive 3D experiences. Launching January 2027.",
+    images: ["https://kaushikranjan.com/og.png"],
     creator: "@mekaushikranjan",
   },
   icons: {
@@ -96,14 +97,14 @@ const jsonLd = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${outfit.variable} ${instrument.variable} ${spaceGrotesk.variable}`}>
+    <html lang="en" suppressHydrationWarning className={`${outfit.variable} ${instrument.variable} ${spaceGrotesk.variable}`}>
       <head>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="font-sans antialiased">{children}</body>
+      <body suppressHydrationWarning className="font-sans antialiased">{children}</body>
     </html>
   );
 }

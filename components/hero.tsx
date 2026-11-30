@@ -63,6 +63,15 @@ export function Hero({ ready = true }: { ready?: boolean }) {
             </motion.div>
           ))}
         </h1>
+
+        <motion.p
+          initial={{ opacity: 0, y: 12 }}
+          animate={ready ? { opacity: 1, y: 0 } : undefined}
+          transition={{ duration: 0.9, delay: 0.3 }}
+          className="mt-4 font-[family-name:var(--font-space)] text-xs font-medium uppercase tracking-[0.25em] text-[#bed2eb]/80 sm:mt-6 sm:text-sm sm:tracking-[0.3em] md:text-base"
+        >
+          Developer &amp; Creative Technologist
+        </motion.p>
       </motion.div>
     </section>
   );
